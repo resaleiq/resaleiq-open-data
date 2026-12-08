@@ -29,6 +29,8 @@ Every price file carries a sample size (`departures_n` or `n`); every fee file c
 
 Live, updated versions and the method: https://resaleiq.dev/data and https://resaleiq.dev/facts
 
+Check one item against these prices, free and without an account: https://resaleiq.dev/tools/vinted-price-checker?utm_source=github&utm_medium=referral&utm_campaign=hero_links_202612&utm_content=gh_open_data
+
 ## Use it
 
 Journalists, bloggers, resellers and researchers can quote or chart any of it with the credit line above. If you find an error, tell us: support@resaleiq.dev
